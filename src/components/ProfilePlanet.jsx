@@ -4,7 +4,7 @@ import * as THREE from "three";
 function ProfilePlanet() {
   const texture = useLoader(
     THREE.TextureLoader,
-    "src/assets/profile.jpeg"
+    "src/assets/cse.png"
   );
 
   return (
